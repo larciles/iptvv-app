@@ -1,0 +1,17 @@
+{
+  "name": "iptvv",
+  "version": "0.1.0",
+  "description": "IPTV viewer minimal",
+  "main": "update-channels.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^8.3.3",
+    "@capacitor/cli": "^8.3.3",
+    "@capacitor/core": "^8.3.3"
+  }
+}

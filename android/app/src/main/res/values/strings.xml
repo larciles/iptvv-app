@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">iptvv</string>
+    <string name="title_activity_main">iptvv</string>
+    <string name="package_name">com.lisandro.iptvv</string>
+    <string name="custom_url_scheme">com.lisandro.iptvv</string>
+</resources>

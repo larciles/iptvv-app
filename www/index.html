@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>IPTVV</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>IPTVV</h1>
+
+  <div id="layout">
+
+    <aside id="sidebar">
+      <h2>Canales</h2>
+      <input id="search" type="text" placeholder="Buscar (nombre o categoria)..." autocomplete="off">
+      <ul id="channels"></ul>
+    </aside>
+
+    <main id="player">
+
+      <div id="manual">
+        <input
+          id="streamUrl"
+          type="text"
+          placeholder="O pega URL .m3u8"
+        >
+        <button id="playBtn">Play</button>
+      </div>
+
+      <div id="status"></div>
+      <div id="stats"></div>
+
+      <video
+        id="video"
+        controls
+        autoplay
+        playsinline
+      ></video>
+    </main>
+
+  </div>
+
+  <script src="hls.min.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

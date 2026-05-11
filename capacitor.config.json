@@ -1,0 +1,14 @@
+{
+  "appId": "com.lisandro.iptvv",
+  "appName": "iptvv",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
